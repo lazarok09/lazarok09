@@ -32,7 +32,7 @@ Hello 😎
   <h1 align=center> 🐿️ What am i doing now ? </h1>
   
 <p>
-Enhancing User Experiences in a Cutting-Edge Streaming Web Application 📼 Leveraging the Pinnacle of Web Development Technologies, including Next.js, Storybook, and TypeScript 😋
+Enhancing AI driven workflows with Operational Research, Clustering Algorithms and Ai Memory research 📼 Leveraging the Pinnacle of Web Development Technologies, including Next.js, NestJS, and Golang 😋
 </p>
 
 <span align=center>
