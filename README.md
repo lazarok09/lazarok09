@@ -9,16 +9,10 @@ Hello 😎
 
 </span>
 
-:zap: GitHub Stats 
-
-<div href="">
-
-<img height=200rem src="https://github-readme-stats.vercel.app/api?username=lazarok09&show_icons=true&theme=radical" alt="github status" />
-
-<img height=200rem  src="https://github-readme-stats.vercel.app/api/top-langs/?username=lazarok09&theme=radical" />
+ 
  
 
-</div>
+ 
 <div> 
   
 
@@ -60,7 +54,7 @@ Enhancing AI driven workflows with Operational Research, Clustering Algorithms a
 ## Recent stuff
 - :memo: I recentily got my first post-graduate diploma 🎉
 - :books: I’m currently learning more about CORS, Chromecast and OTT Industry.
-- 🥅 2024 Goals: Learn Golang 💙
+- 🥅 2027 Goals: Be freaking good with Kubernetes  💙
 - ⚡ Fun fact: I play harmonica and ukulele :sunglasses: [See it on YouTube #shame](https://youtu.be/yPhUzra9deA)
 ### Connect with me:
 
